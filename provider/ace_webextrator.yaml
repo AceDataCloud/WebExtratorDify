@@ -1,0 +1,30 @@
+identity:
+  author: acedatacloud
+  name: ace_webextrator
+  label:
+    en_US: WebExtrator by Ace Data Cloud
+    zh_Hans: Ace WebExtrator 网页提取
+  description:
+    en_US: Extract or render a public webpage and recover an original task result.
+    zh_Hans: 提取或渲染公开网页并查看原任务结果。
+  icon: icon.png
+  tags:
+    - search
+credentials_for_provider:
+  acedata_bearer_token:
+    type: secret-input
+    required: true
+    label:
+      en_US: Ace Data Cloud General application key
+      zh_Hans: Ace Data Cloud 通用应用 Key
+    help:
+      en_US: Enable WebExtrator and read-only model catalog access for your application key.
+      zh_Hans: 请使用可访问 WebExtrator 和只读模型目录的通用应用 Key。
+    url: https://platform.acedata.cloud/console/applications?utm_source=dify&utm_medium=referral&utm_campaign=evergreen
+extra:
+  python:
+    source: provider/ace_webextrator.py
+tools:
+  - tools/extract_page.yaml
+  - tools/render_page.yaml
+  - tools/get_task.yaml
