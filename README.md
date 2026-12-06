@@ -1,5 +1,7 @@
 # WebExtrator for Dify
 
+> **Retired standalone Dify plugin.** Standalone Dify development and new submissions have ended. Existing installations can continue using the original plugin. The last author package is [v0.1.2](https://github.com/AceDataCloud/WebExtratorDify/releases/tag/v0.1.2) and remains available for workspaces that allow local installation. The documented WebExtrator API remains a migration reference. Keep the original task ID and validate each output mapping when replacing a node.
+
 Extract Markdown and structured data or render visible text and HTML from a single public webpage. Recover a previously submitted job using its original task ID or trace ID. [Plugin source](https://github.com/AceDataCloud/WebExtratorDify)
 
 ## Setup
